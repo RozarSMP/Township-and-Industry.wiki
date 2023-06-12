@@ -2,169 +2,169 @@
 - changes to recipes in the T&I modpack to better integrate pam's harvestcraft into the rest of the pack, as well as some other changes
 
 # Food
-### Apple Cider
+**Apple Cider**
 - now only uses the one from Farmer's Delight
 
-### Apple Pie
+**Apple Pie**
 - now only uses the one from Farmer's Delight
 
-### Bacon and Eggs
+**Bacon and Eggs**
 - now only uses the one from Farmer's Delight
 
-### Batter
+**Batter**
 - can no longer be eaten
 
-### Blueberry Pie
+**Blueberry Pie**
 - now only uses the one from BYG
 
-### Brownie
+**Brownie**
 - now only uses the one from Create: Factory
 - mixing needs less liquid chocolate
 - added a (more expensive) crafting recipe
 
-### Burger
+**Burger**
 - ham, cheese, and deluxe now use the FD/Delightful ones
 
-### Butter
+**Butter**
 - now only uses the one from Pam's Harvestcraft
 - can no longer be eaten
 
-### Caramel
+**Caramel**
 - Pam's bar is effectively a smaller Create:Confectionery bar
-+ can cut with knife (1 -> 2) or mechanical saw (1 -> 2.5)
-+ both melt back
+  - can cut with knife (1 -> 2) or mechanical saw (1 -> 2.5)
+  - both melt back
 - Pam's bar slightly less nutritious
 
-### Cheese
+**Cheese**
 - can now only be created through Flaxen Cheese Wheels
-+ these can be cut into smaller cheese from pam's
+  - these can be cut into smaller cheese from pam's
 - changed nutrition values, pam's is half it used to be and a wedge of flaxen or scarlet cheese has a bit less than cooked mutton
 
-### Chocolate Bar
+**Chocolate Bar**
 - Pam's bar is effectively a smaller Create bar
-+ can cut with knife (1 -> 2) or mechanical saw (1 -> 2.5)
-+ both melt back
+  - can cut with knife (1 -> 2) or mechanical saw (1 -> 2.5)
+  - both melt back
 
-### Chocolate Roll
+**Chocolate Roll**
 - removed the literal roll from Pam's
 
-### Cream (Pam's)
+**Cream (Pam's)**
 - halved nutrition value
 
-### Coffee
+**Coffee**
 - removed hot coffee, expresso, coffee con leche
 - hazelnut coffee brewed with FR coffe and has coffee properties
 
-### Coffee Bean
+**Coffee Bean**
 - FR is "high-grade", Pam's is "low-grade"
-+ cut (10%) or mill (15%) low-grade beans to make high-grade beans
+  - cut (10%) or mill (15%) low-grade beans to make high-grade beans
 - can no longer be eaten
 
-### Cocoa Powder
+**Cocoa Powder**
 - now only uses the one from Create: Confectionery
 - craft with 2 cocoa beans and a grinder, or crush using the create way for more efficiency and extra cocoa butter
 
-### Cooking Oil
+**Cooking Oil**
 - can no longer be eaten
 
-### Dough
+**Dough**
 - Create recipes now make Wheat Dough (FD)
 - Farmer's delight recipe makes less dough, but using wheat flour makes the original amount
 - Pam's recipe now only makes 1 Dough
 - Create mixing now yields 1.15x more Wheat Dough (FD) and 1.4x more Dough (Pam's)
 
-### Flour
+**Flour**
 - Wheat Flour can now be crafted with wheat and a grinder tool
 - Flour is now crafted with 2 instead of 1 flour crop
 
-### Fried Egg
+**Fried Egg**
 - now only uses the one from Farmer's Delight
 
-### Fried Rice
+**Fried Rice**
 - now only uses the one from Farmer's Delight
 
-### Hot Chocolate
+**Hot Chocolate**
 - removed in favor of hot cocoa (FD)
-+ hot cocoa can now be made with either 2 cocoa beans or 1 crushed cocoa
+  - hot cocoa can now be made with either 2 cocoa beans or 1 crushed cocoa
 
-### Jerky
+**Jerky**
 - now only uses the one from Brewin' and Chewin'
 
-### Kimchi
+**Kimchi**
 - kept both types distinguished by description
 - both are usable in Korean Dinner recipe
-+ added a forge:kimchi/kimchi tag
+  - added a forge:kimchi/kimchi tag
 
-### Marshmallows
+**Marshmallows**
 - removed Pam's
 - removed marshmallow on a stick using water bottle
 - added crafting recipe
 
-### Mayonnaise
+**Mayonnaise**
 - can no longer be eaten
 
-### Melon Juice
+**Melon Juice**
 - kept all types, distinguished by description
 - FD one is a "pitcher", and can be crafted into 2 pam ones
 
-### Mixed Salad
+**Mixed Salad**
 - now only uses the one from Farmer's Delight
 - recipe now uses salad dressing, and beetroot can now be any forge:vegetables
 - increased nutrition
 
-### Noodle Soup
+**Noodle Soup**
 - now only uses the one from Farmer's Delight
 
-### Omurice
+**Omurice**
 - now only uses the one from Large Meals
 
-### Potato Soup
+**Potato Soup**
 - now only uses the one from Large Meals
 
-### Pumpkin Pie Slice
+**Pumpkin Pie Slice**
 - now only uses the one from Delightful
 
-### Pumpkin Soup
+**Pumpkin Soup**
 - now only uses the one from Farmer's Delight
 
-### (Raw) Pasta
+**(Raw) Pasta**
 - now uses Raw Pasta (FD)
 - Create cutting yields 1.15x from dough
 
-### Roast Chicken
+**Roast Chicken**
 - kept both types, distinguished by description
 
-### Shepherd's Pie
+**Shepherd's Pie**
 - now only uses the one from Farmer's Delight
 
-### Vegetable Soup
+**Vegetable Soup**
 - now only uses the one from Farmer's Delight 
 
-### Salad Dressing
+**Salad Dressing**
 - can no longer be eaten
 
-### Salt
+**Salt**
 - can no longer be eaten
 
-### Sandwich
+**Sandwich**
 - removed basic & leafy chicken & fish
 - ham & cheese uses the FD one
   - added modified Pam's recipe
 
-### Smores
+**Smores**
 - now only uses the one from Delightful
 
-### (C:F) Spread
+**(C:F) Spread**
 - now craftable
 
-### Tea
+**Tea**
 - removed Pam's green, hot, dandelion, rose petal tea, sweet tea
 - Pam's tealeaf now only crafts into Farmer's Respite green tea leaves
 - chai and earl grey tea are now brewed with the tea kettle
 - remaining Pam teas have 16 max stack size
 
-### Vinegar
+**Vinegar**
 - can no longer be eaten
 
-### Walnut Brownie
+**Walnut Brownie**
 - now craftable
