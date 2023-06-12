@@ -1,5 +1,4 @@
-- combination of `pamsdelight.zs` and `tifix` datapack
-- changes to recipes in the T&I modpack to better integrate pam's harvestcraft into the rest of the pack, as well as some other changes
+Pam's Harvestcraft is integrated a bit better into the modpack, as well as some other mods with each other in the food category.
 
 # Food
 **Apple Cider**
