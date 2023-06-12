@@ -1,5 +1,12 @@
 Pam's Harvestcraft is integrated a bit better into the modpack, as well as some other mods with each other in the food category.
 
+# Crops
+Farmer's Delight crops are preferred over Pam's as they both not only have the same uses, but the former also comes with more of its own such as in villager trading or unique ways to grow them.
+- Pam's food and crops already existing will remain, but the latter will drop (greatly reduced) Farmer's Delight loot as if it was a block from FD.
+- The overlapping crops have also been removed from Pam's gardens' loot tables.
+
+It is advised to switch to fully to the Farmer's delight version of onion, tomato, cabbage, and rice when possible. 
+
 # Food
 **Apple Cider**
 - now only uses the one from Farmer's Delight
